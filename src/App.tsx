@@ -16,6 +16,10 @@ const DataMint = lazy(() => import('./pages/projects/DataMint'))
 const Text2SQL = lazy(() => import('./pages/projects/Text2SQL'))
 const SearchEngine = lazy(() => import('./pages/projects/SearchEngine'))
 const MovieRecommender = lazy(() => import('./pages/projects/MovieRecommender'))
+const ConsultationReservation = lazy(() => import('./pages/projects/ConsultationReservation'));
+const DriveSafe = lazy(() => import('./pages/projects/DriveSafe'));
+const PetrRun = lazy(() => import('./pages/projects/PetrRun'));
+const DisputeDashboard = lazy(() => import('./pages/projects/DisputeDashboard'));
 
 // Lazy load below-the-fold components for better initial load
 const Projects = lazy(() => import('./components/section/Projects'))
@@ -110,6 +114,26 @@ function AppContent() {
               <Route
                 path="/projects/text2sql"
                 element={<Text2SQL />}
+              />
+
+              <Route
+                path="/projects/consultation-reservation"
+                element={<ConsultationReservation />}
+              />
+
+              <Route
+                path="/projects/drivesafe"
+                element={<DriveSafe />}
+              />
+
+              <Route
+                path="/projects/petrrun"
+                element={<PetrRun />}
+              />
+
+              <Route
+                path="/projects/dispute-dashboard"
+                element={<DisputeDashboard />}
               />
 
               <Route

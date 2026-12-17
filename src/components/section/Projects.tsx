@@ -8,7 +8,8 @@ import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '../ui/
 import { ExternalLink, Code, Heart, ChevronLeft, ChevronRight } from 'lucide-react';
 import { socialLinks } from '../../config/socialLinks';
 import { lightStars, darkStars, specialStars } from '../../assets/stars';
-import { comingSoon, DataMintIcon, MovieRecommenderIcon, SearchEngineIcon, Text2SQLIcon } from '../../assets';
+import { comingSoon, DataMintIcon, MovieRecommenderIcon, SearchEngineIcon, Text2SQLIcon, CalendarIcon, RoadIcon, GameIcon, ChartIcon
+} from '../../assets';
 
 const Projects = () => {
   const { isDarkMode } = useDarkMode();
@@ -287,9 +288,72 @@ const Projects = () => {
         "Scikit-learn",
         "Collaborative Filtering"
       ],
-      icon: MovieRecommenderIcon,
-      detailsUrl: "/projects/movie-recommender",
+            detailsUrl: "/projects/movie-recommender",
       githubUrl: socialLinks.repositories.projectFour
+    },
+    {
+      title: "UCI Consultation Reservation System",
+      description:
+        "A full-stack scheduling platform designed for UCI students, supporting capacity-based bookings, reservation modifications, cancellations, and persistent database storage.",
+      technologies: [
+        "JavaScript",
+        "Node.js",
+        "PostgreSQL",
+        "Neon",
+        "Drizzle ORM",
+        "Vercel"
+      ],
+      icon: CalendarIcon,
+      detailsUrl: "/projects/consultation-reservation",
+      githubUrl: ""
+    },
+    {
+      title: "DriveSafe",
+      description:
+        "A location-aware road safety application that analyzes approximately seven million historical accident records to identify nearby high-risk areas and provide location-based alerts.",
+      technologies: [
+        "Python",
+        "FastAPI",
+        "Pandas",
+        "React",
+        "TypeScript",
+        "Google Maps API"
+      ],
+      icon: RoadIcon,
+      detailsUrl: "/projects/drivesafe",
+      githubUrl: "https://github.com/aanya2005/DriveSafe"
+    },
+    {
+      title: "PetrRun",
+      description:
+        "A GeoGuessr-inspired campus speedrunning game developed at the 2025 GitHub/UCI Summer Hackathon, combining interactive mapping, browser graphics, and competitive timed gameplay.",
+      technologies: [
+        "React",
+        "TypeScript",
+        "Three.js",
+        "Leaflet",
+        "GSAP",
+        "Tailwind CSS"
+      ],
+      icon: GameIcon,
+      detailsUrl: "/projects/petrrun",
+      githubUrl: "https://github.com/aanya2005/PetrRun"
+    },
+    {
+      title: "AI Dispute Management Dashboard",
+      description:
+        "An enterprise dashboard prototype showcasing AI-assisted dispute resolution, financial risk analysis, human-in-the-loop approvals, and interactive business impact reporting.",
+      technologies: [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Vinext",
+        "Vite",
+        "Data Visualization"
+      ],
+      icon: ChartIcon,
+      detailsUrl: "/projects/dispute-dashboard",
+      githubUrl: "https://github.com/aanya2005/Dispute_Management-_Dashboard"
     }
   ];
 
@@ -529,10 +593,19 @@ const Projects = () => {
                       <ExternalLink className="h-4 w-4" aria-hidden="true" />
                       Details
                     </Link>
-                    <a href={project.githubUrl} className="project-btn-outline flex items-center gap-1" style={{ textDecoration: 'none' }} target="_blank" rel="noopener noreferrer" aria-label={`View ${project.title} source code on GitHub`}>
-                      <Code className="h-4 w-4" aria-hidden="true" />
-                      Code
-                    </a>
+                    {project.githubUrl && (
+                      <a
+                        href={project.githubUrl}
+                        className="project-btn-outline flex items-center gap-1"
+                        style={{ textDecoration: 'none' }}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`View ${project.title} source code on GitHub`}
+                      >
+                        <Code className="h-4 w-4" aria-hidden="true" />
+                        Code
+                      </a>
+                    )}
                   </div>
                 </CardContent>
               </Card>
