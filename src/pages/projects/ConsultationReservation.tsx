@@ -7,7 +7,7 @@ import ProjectOverview from "../../components/project/ProjectOverview";
 import TechStack from "../../components/project/TechStack";
 import TechnicalHighlights from "../../components/project/TechnicalHighlights";
 
-import CalendarIcon from "../../assets";
+import { CalendarIcon } from "../../assets";
 
 const ConsultationReservation = () => {
   return (

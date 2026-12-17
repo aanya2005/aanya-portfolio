@@ -288,7 +288,8 @@ const Projects = () => {
         "Scikit-learn",
         "Collaborative Filtering"
       ],
-            detailsUrl: "/projects/movie-recommender",
+      icon: MovieRecommenderIcon,
+      detailsUrl: "/projects/movie-recommender",
       githubUrl: socialLinks.repositories.projectFour
     },
     {
