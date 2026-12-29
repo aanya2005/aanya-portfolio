@@ -1,5 +1,6 @@
 import { lazy, Suspense } from 'react'
 import { Routes, Route } from 'react-router-dom'
+import { Analytics } from '@vercel/analytics/react'
 import { DarkModeProvider, useDarkMode } from './contexts/DarkModeContext'
 import { useThemeColors } from './hooks/useThemeColors'
 import { colors } from './styles/colors'
@@ -160,6 +161,7 @@ function App() {
   return (
     <DarkModeProvider>
       <AppContent />
+      <Analytics />
     </DarkModeProvider>
   )
 }
